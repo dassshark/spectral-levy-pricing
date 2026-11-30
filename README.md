@@ -61,8 +61,8 @@ $$\hat\psi^{\mathbb Q}(\xi)=\frac1{\Delta t}\,\frac1n\sum_{k}\big(e^{i\xi\tilde 
 Нужен Python 3.10 или новее (проверено на Python 3.13, NumPy 2.5, SciPy 1.18, pandas 3.0, Matplotlib 3.11).
 
 ```bash
-git clone https://github.com/<user>/<repository>.git
-cd <repository>
+git clone https://github.com/dassshark/spectral-levy-pricing.git
+cd spectral-levy-pricing
 python -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
